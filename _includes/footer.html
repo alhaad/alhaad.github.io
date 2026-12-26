@@ -1,3 +1,10 @@
-{% comment %}
-  Removed the footer completely from the minima template.
-{% endcomment %}
+<footer class="site-footer">
+  <div class="wrapper site-footer-inner">
+    <span>Views expressed here are my own.</span>
+    <span class="footer-links">
+      <a href="{{ "/feed.xml" | relative_url }}">RSS</a>
+      <span aria-hidden="true">·</span>
+      <a href="{{ "/posts/" | relative_url }}">Posts</a>
+    </span>
+  </div>
+</footer>

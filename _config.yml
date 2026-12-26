@@ -1,23 +1,35 @@
 title: Alhaad Gokhale
-description: >- # this means to ignore newlines until "baseurl:"
-  Personal website
-baseurl: "" # the subpath of your site, e.g. /blog
-url: "https://alhaad.github.io/" # the base hostname & protocol for your site, e.g. http://example.com
+description: >-
+  Principal Engineer at Google DeepMind in Bengaluru working on LLM inference
+  and serving efficiency.
+baseurl: ""
+url: "https://alhaad.github.io"
 
-author: null
-email: null
+author:
+  name: Alhaad Gokhale
+  twitter: alhaadgokhale
 
-# Social media in footer.
+# Social profiles
 twitter_username: alhaadgokhale
-github_username:  alhaad
-linkedin_username: alhaad-gokhale-0404ab84
+github_username: alhaad
+linkedin_username: alhaad
+scholar_url: "https://scholar.google.com/citations?user=CBSUes0AAAAJ&hl=en"
 
-# Enable Google Analytics
-google_analytics: UA-71823202-1
+twitter:
+  username: alhaadgokhale
+  card: summary
 
-# Enabling comments (via disqus)
-disqus:
-  shortname: alhaad
+social:
+  name: Alhaad Gokhale
+  links:
+    - https://x.com/alhaadgokhale
+    - https://www.linkedin.com/in/alhaad/
+    - https://scholar.google.com/citations?user=CBSUes0AAAAJ&hl=en
+    - https://github.com/alhaad
+
+header_pages:
+  - posts.md
+  - resume.md
 
 # Build settings
 markdown: kramdown
@@ -25,10 +37,8 @@ theme: minima
 plugins:
   - jekyll-feed
   - jekyll-redirect-from
+  - jekyll-seo-tag
 
-# Exclude from processing.
-# The following items will not be processed, by default. Create a custom list
-# to override the default setting.
 exclude:
   - Gemfile
   - Gemfile.lock
