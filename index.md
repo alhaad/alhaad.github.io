@@ -37,7 +37,7 @@ layout: default
       speculative decoding, and open co-design problems.
     </p>
     <div class="talk-links">
-      {%- comment -%} Add <a href="{{ '/assets/scaling-model-inference-2026.pdf' | relative_url }}">Slides (PDF) ↗</a> once the deck PDF is exported. {%- endcomment -%}
+      <a href="{{ '/assets/scaling-model-inference-2026.pdf' | relative_url }}">Slides (PDF) ↗</a>
       <a href="https://luma.com/jzlwudmg">Event page ↗</a>
     </div>
   </div>
