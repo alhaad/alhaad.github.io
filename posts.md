@@ -12,7 +12,7 @@ permalink: /posts/
         <span class="post-meta">{{ post.date | date: "%b %-d, %Y" }}</span>
 
         <h2>
-          <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+          <a class="post-link" href="{{ post.url | relative_url }}">{% if post.display_title %}{{ post.display_title }}{% else %}{{ post.title | escape }}{% endif %}</a>
         </h2>
       </li>
     {% endfor %}

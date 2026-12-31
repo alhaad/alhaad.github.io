@@ -1,6 +1,7 @@
 ---
 layout: post
-title: "'The quick & easy way to effective speaking' by Dale Carnegie"
+title: "The Quick & Easy Way to Effective Speaking by Dale Carnegie"
+display_title: "<em>The Quick &amp; Easy Way to Effective Speaking</em> by Dale Carnegie"
 ---
 
 ## Basic principles of effective speaking
